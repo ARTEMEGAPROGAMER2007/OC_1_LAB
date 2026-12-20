@@ -1,0 +1,9 @@
+build/
+out/
+.vs/
+.idea/
+cmake-build-*/
+*.exe
+*.obj
+*.pdb
+*.ilk
